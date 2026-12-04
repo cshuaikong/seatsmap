@@ -8,7 +8,8 @@
 |---|---|
 | `seatmap-designer.umd.js` | UMD 单文件（Vue / Leafer / CSS 全内置，运行时注入样式）—— 静态页 / jQuery / Vue2 |
 | `seatmap-designer.es.js` + `seatmap-designer.css` | ES **单文件**：默认导出为命令式类，命名导出 `SeatMapDesignerVue` 为 Vue 组件；Leafer 内置，仅 Vue 为外部依赖 |
-| `package.json` | npm 包元信息（安装 / 引用入口） |
+| `package.json` | npm 包元信息（安装 / 引用入口），`version` 为本次发版版本号 |
+| `CHANGELOG.md` | 版本变更记录（每次发版由打包流程校验并附带） |
 | `README.md` | 本地快速接入说明与在线文档入口 |
 
 ## 快速开始
