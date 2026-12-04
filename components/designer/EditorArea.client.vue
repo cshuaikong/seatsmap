@@ -2,6 +2,7 @@
 import { ref, nextTick } from 'vue'
 import { SeatMapDesignerVue } from 'seatmap-designer'
 import 'seatmap-designer/style.css'
+import { DEMO_AREA_LIST } from './demo-area-seats.js'
 
 const emit = defineEmits(['dirty', 'save', 'ready'])
 
@@ -21,11 +22,9 @@ async function handleSave(payload) {
 }
 
 // 演示：后台预建区域列表（真实场景由后端接口返回；此处硬编码演示「绑定区域」交互）
-const demoAreaList = [
-  { area_id: 101, area_name: '东区' },
-  { area_id: 102, area_name: '西区' },
-  { area_id: 103, area_name: 'VIP 区' },
-]
+// 三个区域都带老系统座位表（数据见 ./demo-area-seats.js）：绑定任意一个都会把该区域的座位
+// 转换后铺进当前分区（与 app 演示壳 src/shell/EditorArea.vue 完全同一份数据与用法）
+const demoAreaList = DEMO_AREA_LIST
 
 const designerOptions = {
   zoom: { max: 100 },
