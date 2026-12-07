@@ -1,6 +1,6 @@
 {
   "name": "seatmap-designer",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "description": "Seatmap Designer — 座位图编辑器组件库",
   "type": "module",
   "main": "seatmap-designer.umd.js",
